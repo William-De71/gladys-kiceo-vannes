@@ -1,0 +1,45 @@
+{
+  "name": "gladys-kiceo-vannes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "External Gladys Assistant integration for Kicéo, the buses of Vannes: real-time departures, delays and cancellations at your stops, scenes and a dashboard widget.",
+  "homepage": "https://github.com/William-De71/gladys-kiceo-vannes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/William-De71/gladys-kiceo-vannes.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@gladysassistant/integration-sdk": "^0.16.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "gladys-assistant",
+    "gladys-assistant-integration",
+    "kiceo",
+    "vannes",
+    "golfe-du-morbihan",
+    "gtfs-realtime",
+    "public-transport",
+    "bus",
+    "home-automation"
+  ]
+}

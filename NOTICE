@@ -1,0 +1,22 @@
+Gladys Kicéo Vannes integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Kicéo, the bus network of Golfe du Morbihan - Vannes
+agglomération, run by Transdev GMVA Mobilités, published on
+https://transport.data.gouv.fr/datasets/reseau-urbain-kiceo
+(timetable served by data.gouv.fr; trip updates through the proxy of
+transport.data.gouv.fr) under the Licence Ouverte / Open Licence 2.0
+(Etalab): https://www.etalab.gouv.fr/licence-ouverte-open-licence/.
+Source: Kicéo, Transdev GMVA Mobilités. The widgets show the source (Kicéo)
+and the time of each reading. The files under test/fixtures are extracts of
+these data, kept under the same licence.
+
+The logo on cover.jpg and docs/assets/cover.svg is "Logo Kicéo.svg" from
+Wikimedia Commons (public domain); the marks belong to Kicéo and Golfe du
+Morbihan - Vannes agglomération.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Kicéo, Transdev GMVA Mobilités or Golfe du Morbihan - Vannes agglomération.

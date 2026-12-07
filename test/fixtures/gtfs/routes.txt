@@ -1,0 +1,200 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,route_sort_order
+1,Kicéo,1,Clinique Océane - Kerniol - République - Cliscouët - Cassard,,3,,E2001A,FFFFFF,5
+2,Kicéo,2,P+R Ouest - Madeleine - République - PIBS 2 - Petit Tohannic - Kersec,,3,,2699D1,FFFFFF,6
+3,Kicéo,3,Kersec - Poulfanc - Delestraint - République - Sq. Morbihan - Conleau,,3,,A3C653,FFFFFF,7
+4,Kicéo,4,Meucon - Saint-Avé Burguin - Gare SNCF Nord - République - Arradon Médiathèque,,3,,EE7F00,FFFFFF,8
+5,Kicéo,5,Parissot - République - Quais de Séné,,3,,9D4C94,FFFFFF,9
+19,Kicéo,6a,P+R Ouest - République - Gare SNCF Sud - PIBS 2 - IUT - P+R Ouest,,3,,E75294,FFFFFF,10
+20,Kicéo,6b,P+R Ouest - IUT - PIBS 2 - Gare SNCF Sud - République - P+R Ouest,,3,,E75294,FFFFFF,11
+7,Kicéo,7,Saint-Avé Le Poteau - Gare SNCF Sud - République - Parc du Golfe - Séné Kergrippe,,3,,00925B,FFFFFF,12
+8,Kicéo,8,Plescop - Keranguen - République - Gare SNCF Sud,,3,,C19831,FFFFFF,13
+366,Kicéo,9,Saint-Nolff - Gare SNCF Sud - Hôtel de Ville,,3,,FFCD1C,000000,14
+10,Kicéo,10,Theix-Noyalo - Séné Poulfanc - Vannes,,3,,172983,FFFFFF,15
+11,Kicéo,11,Plougoumelen - Ploeren - Vannes,,3,,69BD97,FFFFFF,16
+12,Kicéo,12,Hôpital - Le Port - République - Gare SNCF Sud - Maisons du Lac,,3,,EE737A,FFFFFF,17
+21,Kicéo,TRM,Terminéo,,3,,4E2583,FFFFFF,18
+22,Kicéo,D1,Clinique Océane - Pont SNCF - République - Cliscouët - Conleau,,3,,635E62,FFFFFF,20
+23,Kicéo,D2,Parissot - Madeleine - République - Tohannic - Kersec,,3,,9B9399,FFFFFF,21
+24,Kicéo,D3,Saint-Avé Le Poteau - République - Séné Kergrippe,,3,,4D5357,FFFFFF,22
+344,Kicéo,D4,Arradon - Gare SNCF Sud - Theix-Noyalo,,3,,735864,FFFFFF,23
+346,Kicéo,DS - A,Gare SNCF Sud - Ménimur - Petit Molac - République - Gare SNCF Sud,,3,,787160,FFFFFF,24
+381,Kicéo,DS - B,Gare SNCF Sud - Radieuse - Université - Kersec - Gare SNCF Sud,,3,,73C9BF,FFFFFF,26
+13,Kicéo,20,Trédion - Elven - Saint-Nolff Kerboulard - Vannes,,3,,D23E52,FFFFFF,27
+14,Kicéo,21,Plougoumelen - Le Bono - Baden - Vannes,,3,,53AD57,FFFFFF,28
+15,Kicéo,22,Sarzeau - Surzur - Theix-Noyalo - Vannes,,3,,006A2A,FFFFFF,29
+16,Kicéo,23,Larmor Baden - Baden Port-Blanc - Arradon Le Moustoir - Vannes,,3,,AD007C,FFFFFF,30
+17,Kicéo,24,Port-Navalo - Arzon - Sarzeau - Vannes,,3,,DF94B4,FFFFFF,31
+18,Kicéo,25,Grand-Champ - Plescop - Vannes,,3,,009FE3,FFFFFF,32
+348,Kicéo,27,Locmaria-Grand-Champ - Locqueltas - Meucon - Vannes,,3,,895C13,FFFFFF,33
+338,Kicéo,30,Ile d'Arz,,3,,006A85,FFFFFF,34
+188,Kicéo,SRL1,SRL1_Renfort L1,,3,,E1071B,FFFFFF,35
+189,Kicéo,SRL4,SRL4_Renfort L4,,3,,EE7F03,FFFFFF,36
+191,Kicéo,SRL6A,SRL6A_Renfort L6A,,3,,E75294,FFFFFF,38
+192,Kicéo,SRL6B,SRL6B_Renfort L6B,,3,,E75294,FFFFFF,39
+193,Kicéo,SRL7,SRL7_Renfort L7,,3,,00925B,FFFFFF,40
+377,Kicéo,602,Baud - Vannes,,3,,E6BE14,FFFFFF,41
+369,Kicéo,603,Vannes - Pontivy - Saint-Brieuc,,3,,A0B937,FFFFFF,42
+370,Kicéo,604,Ploërmel - Malestroit - Vannes,,3,,9B870A,FFFFFF,43
+375,Kicéo,606,Auray - Le Bono - Baden - Vannes,,3,,C38C7D,FFFFFF,44
+376,Kicéo,608,Le Roche Bernard - Damgan - Muzillac - Vannes,,3,,0096AA,FFFFFF,45
+373,Kicéo,609,Rochefort-en-Terre - Questembert - Vannes,,3,,D27D28,FFFFFF,46
+374,Kicéo,611,Saint-Jean-Brévelay - Plumelec - Monterblanc - Vannes,,3,,690041,FFFFFF,47
+178,Kicéo,S82,S82_Theix,,3,,000000,FFFFFF,48
+179,Kicéo,S96,S96_Ecoles Sulniac,,3,,000000,FFFFFF,49
+386,Kicéo,S97,S97_Ecoles Sulniac,,3,,000000,FFFFFF,50
+181,Kicéo,S98,S98_Ecoles Tréffléan,,3,,000000,FFFFFF,51
+6,Kicéo,S101_L25,S101_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,52
+9,Kicéo,S102_L25,S102_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,53
+26,Kicéo,S103_L25,S103_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,54
+27,Kicéo,S104_L25,S104_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,55
+28,Kicéo,S105_L25,S105_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,56
+29,Kicéo,S106_L25,S106_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,57
+30,Kicéo,S107_L25,S107_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,58
+32,Kicéo,S108_L25,S108_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,59
+33,Kicéo,S109_L25,S109_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,60
+34,Kicéo,S110_L25,S110_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,61
+35,Kicéo,S111_L25,S111_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,62
+36,Kicéo,S112_L25,S112_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,63
+37,Kicéo,S113_L25,S113_L25_Collèges de Grand Champ et Plescop,,3,,000000,FFFFFF,64
+384,Kicéo,S114_L25,S114_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,65
+382,Kicéo,S115_L25,S115_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,66
+367,Kicéo,S119,S119_Monterblanc,,3,,000000,FFFFFF,67
+38,Kicéo,S120,S120_Navettes Vannes,,3,,000000,FFFFFF,68
+39,Kicéo,S204_L25,S204_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,69
+40,Kicéo,S205_L25,S205_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,70
+41,Kicéo,S206_L25,S206_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,71
+42,Kicéo,S207_L25,S207_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,72
+43,Kicéo,S208_L25,S208_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,73
+44,Kicéo,S209_L25,S209_L25_Grand Champ vers Vannes,,3,,000000,FFFFFF,74
+45,Kicéo,S211,S211_Theix,,3,,000000,FFFFFF,75
+46,Kicéo,S213,S213_Arradon - Baden,,3,,000000,FFFFFF,76
+47,Kicéo,S213_BIS,S213_BIS_Arradon,,3,,000000,FFFFFF,77
+48,Kicéo,S213_TER,S213_TER_Plougoumelen Ploeren Vannes,,3,,000000,FFFFFF,78
+49,Kicéo,S215,S215_Theix,,3,,000000,FFFFFF,79
+50,Kicéo,S260,S260_Larmor-Baden Baden Arradon Vannes,,3,,000000,FFFFFF,80
+51,Kicéo,S261,S261_Vannes Arradon Larmor-Baden Baden,,3,,000000,FFFFFF,81
+52,Kicéo,S261_BIS,S261_BIS_Baden Arradon Vannes,,3,,000000,FFFFFF,82
+53,Kicéo,S261_TER,S261_TER_Vannes Ploeren Plougoumelen,,3,,000000,FFFFFF,83
+54,Kicéo,S263,S263_Plougoumelen Bono Baden Arradon vers Vannes,,3,,000000,FFFFFF,84
+55,Kicéo,S263_BIS,S263_BIS_Vannes Ploeren,,3,,000000,FFFFFF,85
+56,Kicéo,S264,S264_Vannes vers Arradon,,3,,000000,FFFFFF,86
+57,Kicéo,S281,S281_Vannes Larmor-Baden,,3,,000000,FFFFFF,87
+58,Kicéo,S282,S282_Ploeren Vannes,,3,,000000,FFFFFF,88
+59,Kicéo,S283,S283_Theix,,3,,000000,FFFFFF,90
+60,Kicéo,S284,S284_Ploeren Plougoumelen,,3,,000000,FFFFFF,91
+61,Kicéo,S285,S285_Theix,,3,,000000,FFFFFF,92
+62,Kicéo,S287,S287_Theix,,3,,000000,FFFFFF,94
+63,Kicéo,S288,S288_Theix,,3,,000000,FFFFFF,96
+368,Kicéo,S301,S301_Plescop Vannes,,3,,000000,FFFFFF,98
+64,Kicéo,S302,S302_Elven Vannes,,3,,000000,FFFFFF,100
+65,Kicéo,S302_NAV,S302_NAV_Navettes Libération,,3,,000000,FFFFFF,102
+66,Kicéo,S303,S303_Plescop,,3,,000000,FFFFFF,104
+67,Kicéo,S303_SURZUR,S303_SURZUR_Surzur,,3,,000000,FFFFFF,106
+69,Kicéo,S315,S315_Meucon,,3,,000000,FFFFFF,108
+70,Kicéo,S315_COLLEGE,S315_COLLEGE_Meucon vers Collège St-Avé,,3,,000000,FFFFFF,110
+72,Kicéo,S316,S316_Meucon,,3,,000000,FFFFFF,114
+73,Kicéo,S317,S317_Plescop,,3,,000000,FFFFFF,116
+74,Kicéo,S317_COLLEGE,S317_COLLEGE_Primaires et collège de Saint-Avé,,3,,000000,FFFFFF,118
+75,Kicéo,S318,S318_Navettes Lycées Vannes,,3,,000000,FFFFFF,120
+76,Kicéo,S319,S319_Saint-Avé,,3,,000000,FFFFFF,122
+77,Kicéo,S319_COLLEGE,S319_COLLEGE_Primaires et collège de Saint-Avé,,3,,000000,FFFFFF,124
+78,Kicéo,S320,S320_Saint-Avé,,3,,000000,FFFFFF,125
+79,Kicéo,S321,S321_Saint-Avé,,3,,000000,FFFFFF,126
+80,Kicéo,S321_COLLEGE,S321_COLLEGE_Primaires et collège de Saint-Avé,,3,,000000,FFFFFF,127
+81,Kicéo,S322,S322_Saint-Avé,,3,,000000,FFFFFF,128
+82,Kicéo,S322_COLLEGE,S322_COLLEGE_Primaires et collège de Saint-Avé,,3,,000000,FFFFFF,129
+83,Kicéo,S323,S323_Saint-Avé,,3,,000000,FFFFFF,130
+84,Kicéo,S324,S324_Saint-Avé,,3,,000000,FFFFFF,131
+85,Kicéo,S325,S325_Saint-Nolff,,3,,000000,FFFFFF,132
+86,Kicéo,S326,S326_Elven - Saint-Nolff,,3,,000000,FFFFFF,133
+87,Kicéo,S326_BIS,S326_BIS_Saint-Nolff,,3,,000000,FFFFFF,134
+89,Kicéo,S327,S327_Saint-Nolff,,3,,000000,FFFFFF,135
+91,Kicéo,S328,S328_Saint-Nolff vers Vannes,,3,,000000,FFFFFF,137
+92,Kicéo,S329,S329_Saint-Nolff,,3,,000000,FFFFFF,138
+93,Kicéo,S334,S334_Primaires et Collège Plescop,,3,,000000,FFFFFF,139
+94,Kicéo,S335,S335_Plescop,,3,,000000,FFFFFF,140
+95,Kicéo,S335_,S335_Vannes Plescop,,3,,000000,FFFFFF,141
+96,Kicéo,S336,S336_Plescop,,3,,000000,FFFFFF,142
+97,Kicéo,S337,S337_Elven - Saint-Nolff,,3,,000000,FFFFFF,143
+100,Kicéo,S339,S339_Elven - Saint-Nolff,,3,,000000,FFFFFF,144
+101,Kicéo,S342,S342_Elven - Trédion,,3,,000000,FFFFFF,145
+102,Kicéo,S343,S343_Elven - Vannes,,3,,000000,FFFFFF,146
+103,Kicéo,S344,S344_Elven,,3,,000000,FFFFFF,147
+104,Kicéo,S344_BIS,S344_BIS_Elven,,3,,000000,FFFFFF,148
+105,Kicéo,S344_D,S344_D_Elven,,3,,000000,FFFFFF,149
+106,Kicéo,S345,S345_Elven - Trédion,,3,,000000,FFFFFF,150
+107,Kicéo,S345_BIS,S345_BIS_Elven - Trédion,,3,,000000,FFFFFF,151
+108,Kicéo,S346,S346_Saint-Nolff,,3,,000000,FFFFFF,152
+109,Kicéo,S347,S347_Surzur,,3,,000000,FFFFFF,153
+187,Kicéo,SR_347,SR_347_Renfort Surzur,,3,,000000,FFFFFF,154
+111,Kicéo,S348,S348_Surzur,,3,,000000,FFFFFF,155
+125,Kicéo,S360,S360_Primaires et collège Theix,,3,,000000,FFFFFF,157
+127,Kicéo,S361,S361_Primaires et collège Theix,,3,,000000,FFFFFF,158
+130,Kicéo,S362,S362_Primaires et collège Theix,,3,,000000,FFFFFF,160
+131,Kicéo,S363,S363_Primaires et collège Theix,,3,,000000,FFFFFF,161
+132,Kicéo,S364,S364_Primaires et collège Theix,,3,,000000,FFFFFF,162
+133,Kicéo,S365,S365_Primaires et collège Theix,,3,,000000,FFFFFF,163
+110,Kicéo,S370,S370_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,164
+112,Kicéo,S371,S371_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,165
+126,Kicéo,S372,S372_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,166
+128,Kicéo,S373,S373_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,167
+122,Kicéo,S374,S374_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,168
+372,Kicéo,S375,S375_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,169
+120,Kicéo,S376,S376_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,170
+116,Kicéo,S377,S377_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,171
+114,Kicéo,S378,S378_Primaires et Collèges de Sarzeau,,3,,000000,FFFFFF,172
+119,Kicéo,S385,S385_Presqu'ïle de Rhuys vers Vannes,,3,,000000,FFFFFF,173
+379,Kicéo,S386,S386_Presqu'ile de Rhuys vers Vannes,,3,,000000,FFFFFF,174
+115,Kicéo,S387,S387_Presqu'ïle de Rhuys vers Vannes,,3,,000000,FFFFFF,175
+117,Kicéo,S388,S388_Presqu'ïle de Rhuys vers Vannes,,3,,000000,FFFFFF,176
+68,Kicéo,S389,S389_Presqu'ïle de Rhuys vers Vannes,,3,,000000,FFFFFF,177
+123,Kicéo,S390,S390_Presqu'ïle de Rhuys vers Vannes,,3,,000000,FFFFFF,178
+134,Kicéo,S402,S402_Primaires et collèges Elven,,3,,000000,FFFFFF,181
+135,Kicéo,S438,S438_Collèges Elven,,3,,000000,FFFFFF,182
+136,Kicéo,S439,S439_Collèges Elven,,3,,000000,FFFFFF,183
+137,Kicéo,S440,S440_Primaires et collèges Elven,,3,,000000,FFFFFF,184
+138,Kicéo,S441,S441_Primaires et collèges Elven,,3,,000000,FFFFFF,185
+139,Kicéo,S442,S442_Primaires et collèges Elven,,3,,000000,FFFFFF,186
+140,Kicéo,S443,S443_Primaires et collèges Elven,,3,,000000,FFFFFF,187
+141,Kicéo,S444,S444_Collèges Elven,,3,,000000,FFFFFF,188
+142,Kicéo,S445,S445_Primaires et collèges Elven,,3,,000000,FFFFFF,189
+143,Kicéo,S446,S446_Collèges Elven,,3,,000000,FFFFFF,190
+144,Kicéo,S447,S447_Elven Trédion,,3,,000000,FFFFFF,191
+145,Kicéo,S448,S448_Collèges Elven,,3,,000000,FFFFFF,192
+146,Kicéo,S449,S449_Primaires Elven,,3,,000000,FFFFFF,193
+147,Kicéo,S480,S480_Collèges Elven,,3,,000000,FFFFFF,194
+148,Kicéo,S481,S481_Collèges Elven,,3,,000000,FFFFFF,195
+149,Kicéo,S482,S482_Collèges Elven,,3,,000000,FFFFFF,196
+150,Kicéo,S501,S501_Plougoumelen,,3,,000000,FFFFFF,197
+152,Kicéo,S503,S503_Le Bono - Plougoumelen,,3,,000000,FFFFFF,199
+153,Kicéo,S504,S504_Collèges Arradon,,3,,000000,FFFFFF,200
+154,Kicéo,S505,S505_Collèges Arradon,,3,,000000,FFFFFF,201
+155,Kicéo,S506,S506_Collèges Arradon,,3,,000000,FFFFFF,202
+156,Kicéo,S507,S507_Collèges Arradon,,3,,000000,FFFFFF,203
+157,Kicéo,S508,S508_Collèges Arradon,,3,,000000,FFFFFF,204
+158,Kicéo,S509,S509_Collèges Arradon,,3,,000000,FFFFFF,205
+159,Kicéo,S510,S510_Collèges Arradon,,3,,000000,FFFFFF,206
+160,Kicéo,S511,S511_Collèges Arradon,,3,,000000,FFFFFF,207
+161,Kicéo,S512,S512_Collèges Arradon,,3,,000000,FFFFFF,208
+162,Kicéo,S513,S513_Collèges Arradon,,3,,000000,FFFFFF,209
+163,Kicéo,S514,S514_Collèges Arradon,,3,,000000,FFFFFF,210
+164,Kicéo,S515,S515_Collèges Arradon,,3,,000000,FFFFFF,211
+165,Kicéo,S610,S610_Primaires et collège Plescop,,3,,000000,FFFFFF,212
+167,Kicéo,S612_L25,S612_L25_Collèges de Grand-Champ et Plescop,,3,,000000,FFFFFF,213
+166,Kicéo,S614_L25,S614_L25_Primaires et collège Plescop,,3,,000000,FFFFFF,214
+168,Kicéo,S620,S620_Ecoles Surzur,,3,,000000,FFFFFF,215
+169,Kicéo,S621,S621_Ecoles Surzur,,3,,000000,FFFFFF,216
+170,Kicéo,S640,S640_Ecoles Trédion,,3,,000000,FFFFFF,217
+171,Kicéo,S650,S650_Ecoles Saint-Nolff,,3,,000000,FFFFFF,218
+173,Kicéo,S670,S670_Séné,,3,,000000,FFFFFF,220
+174,Kicéo,S671,S671_Séné,,3,,000000,FFFFFF,221
+175,Kicéo,S672,S672_Séné,,3,,000000,FFFFFF,222
+176,Kicéo,S680,S680_Séné,,3,,000000,FFFFFF,223
+177,Kicéo,S681,S681_Séné,,3,,000000,FFFFFF,224
+182,Kicéo,SCOO_302,SCOO_302_Ecoles Colpo,,3,,000000,FFFFFF,225
+183,Kicéo,SGCP_301,SGCP_301_Ecoles Grandchamp,,3,,000000,FFFFFF,226
+184,Kicéo,SGCP_303,SGCP_303_Ecoles Grandchamp,,3,,000000,FFFFFF,227
+185,Kicéo,SGCP_304,SGCP_304_Ecoles Grandchamp,,3,,000000,FFFFFF,228
+186,Kicéo,SPLN_301,SPLN_301_Ecoles Plaudren,,3,,000000,FFFFFF,229
+194,Kicéo,SXLL_303,SXLL_303_Ecoles Locqueltas,,3,,000000,FFFFFF,230
+383,Kicéo,SXLL_304,SXLL_304_Ecoles Locqueltas,,3,,000000,FFFFFF,232
